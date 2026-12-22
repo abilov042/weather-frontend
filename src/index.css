@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.search {
+  display: flex;
+  gap: 0.5rem;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+}
+
+input,
+button {
+  padding: 0.5rem 0.75rem;
+  font: inherit;
+}
+
+#status {
+  margin: 1.5rem 0 1rem;
+  overflow-wrap: anywhere;
+}
+
+#status h2,
+#status p {
+  margin: 0;
+}
+
+#status .temperature {
+  font-size: 3rem;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.875rem;
+}
